@@ -80,13 +80,6 @@ Windows 只有一条任务栏，图标一多就摊成一片；常用的十几个
 - 「回桌面」直接从整理窗口跳回桌面，不用最小化一堆窗口
 - 只动桌面上的文件，不递归、不碰别的目录
 
-### 5 · 捐赠窗口（可选）
-
-工具一直免费。要是它帮你省了点时间，弹窗里有两张收款码，扫不扫随意。
-
-<p align="center"><img src="screenshots/donate.png" width="440" alt="捐赠窗口"></p>
-
-> 仓库里的 `src/qr-alipay.png`、`src/qr-wechat.png` 是作者的收款码。你要编译自己的版本，换成自己的图重编即可；不想显示这个入口，删掉 `src/Suite.cs` 里 `PillButton donate = ...` 那一段就行。
 
 ## 下载
 
